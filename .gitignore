@@ -1,0 +1,76 @@
+# C++ / QuantLib project gitignore
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+
+# CMake generated artifacts
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+cmake_install.cmake
+Makefile
+install_manifest.txt
+Testing/
+_deps/
+
+# Optional: keep compile_commands.json if you want IDE tooling; comment out to ignore
+# compile_commands.json
+
+# Object / library / binary files
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exe
+*.out
+
+# Precompiled headers / modules / debug symbols
+*.gch
+*.pch
+*.pdb
+*.dSYM/
+*.mod
+*.smod
+*.pcm
+
+# Profiling & coverage
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+coverage/
+
+# Logs & traces
+*.log
+*.trace
+
+# Editor / IDE / Tooling
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+.clangd/
+.clang-tidy
+.cache/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Environment / local config
+.env
+.envrc
+
+# Temporary files
+*.tmp
+*.temp
